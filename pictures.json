@@ -23098,5 +23098,17 @@
       "en": "The area around Opoul seen from the road between the ruins of Opoul castle and Périllos",
       "fr": "La région autour d'Opoul vue sur la route entre les ruines de son château et Périllos"
     }
+  },
+  {
+    "id": 1926,
+    "coordinates": [
+      43.730197,
+      1.919241
+    ],
+    "isLarge": true,
+    "description": {
+      "en": "Greenery between Fiac and Briatexte",
+      "fr": "Verdure entre Fiac et Briatexte"
+    }
   }
 ]
