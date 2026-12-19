@@ -1,4 +1,4 @@
-const lastUpdate = new Date("2026-12-01");
+const lastUpdate = new Date("2026-12-19");
 const lang = ["fr", "en"].includes(document.documentElement.lang)
     ? document.documentElement.lang
     : "en";
