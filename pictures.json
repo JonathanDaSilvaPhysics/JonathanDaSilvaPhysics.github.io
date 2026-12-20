@@ -23194,5 +23194,77 @@
       "en": "The Puigmal massif seen from the road between Saneja and Guils de Cerdanya",
       "fr": "Le massif du Puigmal vu depuis la route entre Saneja et Guils de Cerdanya"
     }
+  },
+  {
+    "id": 1934,
+    "coordinates": [
+      42.433597,
+      1.887867
+    ],
+    "isLarge": true,
+    "description": {
+      "en": "Landscape around the Tosa d'Alp seen from the road between Guils de Cerdanya and Bolvir",
+      "fr": "Paysage autour de la Tosa d'Alp vu depuis la route reliant Guils de Cerdanya à Bolvir"
+    }
+  },
+  {
+    "id": 1935,
+    "coordinates": [
+      42.409882,
+      1.889501
+    ],
+    "isLarge": true,
+    "description": {
+      "en": "Fields in Cerdanya and Serra del Cadí seen from the road between Bolvir and Talltorta",
+      "fr": "Des champs en Cerdagne et serra del Cadí vus depuis la route entre Bolvir et Talltorta"
+    }
+  },
+  {
+    "id": 1936,
+    "coordinates": [
+      42.387668,
+      1.909969
+    ],
+    "isLarge": true,
+    "description": {
+      "en": "The area of Bolvir and the Campcardós massif seen from Urtx",
+      "fr": "La région de Bolvir et le massif de Campcardós vu d'Urtx"
+    }
+  },
+  {
+    "id": 1937,
+    "coordinates": [
+      42.406381,
+      1.942854
+    ],
+    "isLarge": true,
+    "description": {
+      "en": "From left to right, in Cerdanya: Campcardós massif, Carol valley, Puigcerdà and Carlit massif",
+      "fr": "De gauche à droite, en Cerdagne : massif de Campcardós, vallée du Carol, Puigcerdà et massif du Carlit"
+    }
+  },
+  {
+    "id": 1938,
+    "coordinates": [
+      42.407955,
+      1.949037
+    ],
+    "isLarge": true,
+    "description": {
+      "en": "Puigcerdà surrounded by Campcardós (left) and Carlit (right) massif seen from Vilallobent",
+      "fr": "Puigcerdà entourée des massifs de Campcardós (à gauche) et du Carlit (à droite) vus de Vilallobent"
+    }
+  },
+  {
+    "id": 1939,
+    "coordinates": [
+      42.449240,
+      1.935819
+    ],
+    "isLarge": true,
+    "description": {
+      "en": "Scenery of Carol valley, with Latour-de-Carol and Enveitg in the distance",
+      "fr": "Décor de la vallée du Carol, avec Latour-de-Carol et Enveitg au loin"
+    }
   }
 ]
