@@ -23110,5 +23110,89 @@
       "en": "Greenery between Fiac and Briatexte",
       "fr": "Verdure entre Fiac et Briatexte"
     }
+  },
+  {
+    "id": 1927,
+    "coordinates": [
+      42.431378,
+      1.908767
+    ],
+    "isLarge": true,
+    "description": {
+      "en": "Sant Martí d'Aravó church in Cerdanya",
+      "fr": "Église de Sant Martí d'Aravó en Cerdagne"
+    }
+  },
+  {
+    "id": 1928,
+    "coordinates": [
+      42.431075,
+      1.909863
+    ],
+    "isLarge": true,
+    "description": {
+      "en": "The area of Puigcerdà seen from Sant Martí d'Aravó",
+      "fr": "Les environs de Puigcerdà vus de Sant Martí d'Aravó"
+    }
+  },
+  {
+    "id": 1929,
+    "coordinates": [
+      42.444967,
+      1.902805
+    ],
+    "isLarge": true,
+    "description": {
+      "en": "Sant Vicenç church of Saneja and its surroundings",
+      "fr": "Église Sant Vicenç de Saneja et ses environs"
+    }
+  },
+  {
+    "id": 1930,
+    "coordinates": [
+      42.441655,
+      1.884295
+    ],
+    "isLarge": true,
+    "description": {
+      "en": "Latour-de-Carol and Enveitg (center) seen from the road to Guils de Cerdanya",
+      "fr": "Latour-de-Carol et Enveitg (au centre) vus depuis la route menant à Guils de Cerdanya"
+    }
+  },
+  {
+    "id": 1931,
+    "coordinates": [
+      42.441655,
+      1.884295
+    ],
+    "isLarge": true,
+    "description": {
+      "en": "Latour-de-Carol, Enveitg (left) and Puigmal massif (right) seen near Guils de Cerdanya",
+      "fr": "Latour-de-Carol, Enveitg (à gauche) et massif du Puigmal (à droite) vus près de Guils de Cerdanya"
+    }
+  },
+  {
+    "id": 1932,
+    "coordinates": [
+      42.444147,
+      1.882877
+    ],
+    "isLarge": true,
+    "description": {
+      "en": "Guils de Cerdanya and its environment",
+      "fr": "Guils de Cerdanya et son environnement"
+    }
+  },
+  {
+    "id": 1933,
+    "coordinates": [
+      42.441556,
+      1.883072
+    ],
+    "isLarge": true,
+    "description": {
+      "en": "The Puigmal massif seen from the road between Saneja and Guils de Cerdanya",
+      "fr": "Le massif du Puigmal vu depuis la route entre Saneja et Guils de Cerdanya"
+    }
   }
 ]
