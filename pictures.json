@@ -23266,5 +23266,113 @@
       "en": "Scenery of Carol valley, with Latour-de-Carol and Enveitg in the distance",
       "fr": "Décor de la vallée du Carol, avec Latour-de-Carol et Enveitg au loin"
     }
+  },
+  {
+    "id": 1940,
+    "coordinates": [
+      43.189693,
+      2.933143
+    ],
+    "isLarge": true,
+    "description": {
+      "en": "Greenery in the area of Montredon-des-Corbières",
+      "fr": "Verdure dans les environs de Montredon-des-Corbière"
+    }
+  },
+  {
+    "id": 1941,
+    "coordinates": [
+      43.172670,
+      2.924914
+    ],
+    "isLarge": true,
+    "description": {
+      "en": "Vines and Saint-Pierre-des-Clars castle",
+      "fr": "Des vignes et le château de Saint-Pierre-des-Clars"
+    }
+  },
+  {
+    "id": 1942,
+    "coordinates": [
+      43.139489,
+      2.882542
+    ],
+    "isLarge": true,
+    "description": {
+      "en": "Landscape around Saint-Martin-de-Toques castle",
+      "fr": "Paysage autour du château de Saint-Martin-de-Toques"
+    }
+  },
+  {
+    "id": 1943,
+    "coordinates": [
+      43.104266,
+      2.824215
+    ],
+    "isLarge": true,
+    "description": {
+      "en": "Vineyards and the remains of Montséret castle on Roquelongue ridge",
+      "fr": "Vignobles et les vestiges du château de Montséret sur la crête de Roquelongue"
+    }
+  },
+  {
+    "id": 1944,
+    "coordinates": [
+      43.087871,
+      2.960563
+    ],
+    "isLarge": true,
+    "description": {
+      "en": "View over Peyriac Reef in Peyriac-de-Mer",
+      "fr": "Vue sur le Récif de Peyriac à Peyriac-de-Mer"
+    }
+  },
+  {
+    "id": 1945,
+    "coordinates": [
+      43.099436,
+      2.966810
+    ],
+    "isLarge": true,
+    "description": {
+      "en": "Landscape around Saint-Paul Pond near Peyriac-de-Mer",
+      "fr": "Paysage autour de l'étang de Saint-Paul près de Peyriac-de-Mer"
+    }
+  },
+  {
+    "id": 1946,
+    "coordinates": [
+      43.103499,
+      2.971924
+    ],
+    "isLarge": true,
+    "description": {
+      "en": "Scenery around the road between Peyriac-de-Mer and Bages",
+      "fr": "Décor autour de la route entre Peyriac-de-Mer et Bages"
+    }
+  },
+  {
+    "id": 1947,
+    "coordinates": [
+      43.124213,
+      2.991771
+    ],
+    "isLarge": true,
+    "description": {
+      "en": "View of the Bages-Sigean Lagoon and the hills of Narbonne, from Bages",
+      "fr": "Vue sur l'étang de Bages-Sigean et les hauteurs de Narbonne, depuis Bages"
+    }
+  },
+  {
+    "id": 1948,
+    "coordinates": [
+      43.126034,
+      2.987062
+    ],
+    "isLarge": true,
+    "description": {
+      "en": "Bages and its environment",
+      "fr": "Bages et son environnement"
+    }
   }
 ]
